@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef4ff;
+    color: #222;
+}
+
+.dashboard-header {
+    background: #1748c8;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header h1 span {
+    color: #ffd166;
+}
+
+#logoutBtn {
+    background: white;
+    color: #1748c8;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.dashboard-container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.welcome-section {
+    margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.profile-card,
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.profile-card h2 {
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    margin: 10px 0;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.dashboard-card h3 {
+    color: #1748c8;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    margin-bottom: 20px;
+}
+
+.dashboard-card button {
+    background: #1748c8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 650px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-container {
+        width: 92%;
+    }
+}

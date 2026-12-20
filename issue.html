@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Report an Issue | Campus Connect</title>
+
+    <link rel="stylesheet" href="issue.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Campus<span>Connect</span></h2>
+
+        <a href="index.html">Home</a>
+    </header>
+
+    <div class="form-container">
+
+        <h1>Report a Campus Issue</h1>
+
+        <p class="subtitle">
+            Help us make your campus better.
+            Tell us what needs attention.
+        </p>
+
+        <form id="issueForm">
+
+           <label>Student Name</label>
+
+<input type="text"
+id="studentName"
+placeholder="Student name"
+readonly>
+
+            <label>Department</label>
+
+            <select id="department" required>
+
+                <option value="">Select Department</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Science">Information Science</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Mechanical">Mechanical</option>
+                <option value="Civil">Civil</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label>Issue Category</label>
+
+            <select id="category" required>
+
+                <option value="">Select Category</option>
+                <option value="Classroom">Classroom</option>
+                <option value="Hostel">Hostel</option>
+                <option value="Wi-Fi">Wi-Fi / Internet</option>
+                <option value="Library">Library</option>
+                <option value="Washroom">Washroom</option>
+                <option value="Electrical">Electrical</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label>Location</label>
+
+            <input type="text"
+            id="location"
+            placeholder="Example: Block A, Room 204"
+            required>
+
+            <label>Priority</label>
+
+            <select id="priority" required>
+
+                <option value="">Select Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+
+            </select>
+
+            <label>Describe Your Issue</label>
+
+            <textarea
+            id="description"
+            rows="5"
+            placeholder="Explain the problem..."
+            required></textarea>
+
+            <button type="submit">
+                Submit Complaint
+            </button>
+
+        </form>
+
+        <div id="successMessage"></div>
+
+    </div>
+
+   <script type="module" src="issue.js"></script>
+</body>
+</html>

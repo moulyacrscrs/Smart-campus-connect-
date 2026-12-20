@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Campus Connect</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f3ff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background: #1e4fc3;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        button, select {
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .stats {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .stat, .complaint {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .stat {
+            flex: 1;
+            min-width: 120px;
+        }
+
+        #message {
+            margin: 15px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Connect - Admin</h1>
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <h2>Admin Dashboard</h2>
+    <p>Manage student complaints and update their status.</p>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>Total Complaints</h3>
+            <h2 id="totalCount">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Pending</h3>
+            <h2 id="pendingCount">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>In Progress</h3>
+            <h2 id="progressCount">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Resolved</h3>
+            <h2 id="resolvedCount">0</h2>
+        </div>
+    </div>
+
+    <button id="refreshBtn">Refresh Complaints</button>
+
+    <p id="message">Loading complaints...</p>
+
+    <div id="complaintsList"></div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

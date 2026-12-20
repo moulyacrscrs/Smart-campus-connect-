@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | Campus Connect</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h1>Campus<span>Connect</span></h1>
+
+        <button id="logoutBtn">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="studentName">Student</span>!</h2>
+
+            <p>
+                Manage your campus complaints and stay updated.
+            </p>
+        </section>
+
+        <section class="profile-card">
+            <h2>Student Profile</h2>
+
+            <p><strong>Name:</strong> <span id="profileName">Loading...</span></p>
+
+            <p><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+        </section>
+
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <h3>Report an Issue</h3>
+                <p>Submit a new campus complaint.</p>
+
+                <button onclick="window.location.href='issue.html'">
+                    Report Now
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>My Complaints</h3>
+                <p>View and track your submitted complaints.</p>
+
+                <button onclick="window.location.href='tracking.html'">
+                    Track Complaints
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Lost & Found</h3>
+                <p>View lost and found items reported by other students. Report an item you have lost or found.</p>
+
+                <button onclick="window.location.href='lost-found.html'">
+                    Open Lost & Found
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="dashboard.js"></script>
+
+</body>
+</html>

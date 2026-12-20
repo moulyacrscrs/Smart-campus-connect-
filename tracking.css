@@ -1,0 +1,63 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #222;
+}
+
+.tracking-header {
+    background: #1947c5;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tracking-header span {
+    color: #ffd166;
+}
+
+.tracking-header button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #1947c5;
+    cursor: pointer;
+}
+
+.tracking-container {
+    padding: 40px 6%;
+}
+
+.tracking-container h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+}
+
+.complaint-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.complaint-card h3 {
+    color: #1947c5;
+    margin-bottom: 15px;
+}
+
+.complaint-card p {
+    margin-bottom: 12px;
+}

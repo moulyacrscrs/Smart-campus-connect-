@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found | Campus Connect</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .form-box, .item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 18px;
+            background: #2457c5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .item img {
+            max-width: 100%;
+            max-height: 250px;
+            object-fit: contain;
+            display: block;
+            margin: 12px 0;
+        }
+
+        #message {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Campus Connect - Lost & Found</h1>
+
+    <div class="form-box">
+        <h2>Report Lost or Found Item</h2>
+
+        <form id="itemForm">
+
+            <label>Report Type</label>
+            <select id="type" required>
+                <option value="">Select type</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <label>Item Name</label>
+            <input type="text" id="itemName" required>
+
+            <label>Description</label>
+            <textarea id="description" required></textarea>
+
+            <label>Location</label>
+            <input type="text" id="location" required>
+
+            <label>Contact Name</label>
+            <input type="text" id="contactName" required>
+
+            <label>Contact Phone (Optional)</label>
+            <input type="tel" id="contactPhone">
+
+            <label>Upload Item Photo (Optional)</label>
+            <input
+                type="file"
+                id="itemImage"
+                accept="image/jpeg,image/png,image/webp"
+            >
+
+            <button type="submit" id="submitBtn">
+                Submit Report
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <h2>Reported Items</h2>
+    <div id="itemsList">Loading items...</div>
+
+    <button onclick="window.location.href='dashboard.html'">
+        Back to Dashboard
+    </button>
+
+</div>
+
+<script type="module" src="lost-found.js"></script>
+</body>
+</html>
